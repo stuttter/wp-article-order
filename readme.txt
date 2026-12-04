@@ -3,7 +3,7 @@ Contributors: johnjamesjacoby, stuttter
 Tags: title, order, sort, article, grammar
 Requires at least: 4.3
 Tested up to: 7.2
-Stable tag: 0.1.1
+Stable tag: 0.1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=9Q4F4EL5YJ62J
@@ -104,6 +104,9 @@ Users:
 http://github.com/stuttter/wp-article-order/
 
 == Changelog ==
+
+= [0.1.2] - 2026-12-04 =
+* Declare compatibility with WordPress 7.2.
 
 = [0.1.1] - 2015-10-28 =
 * Add German language support
