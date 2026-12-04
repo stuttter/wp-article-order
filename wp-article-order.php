@@ -5,7 +5,7 @@
  * Plugin URI:  http://wordpress.org/plugins/wp-article-order/
  * Author:      John James Jacoby
  * Author URI:  https://profiles.wordpress.org/johnjamesjacoby/
- * Version:     0.1.1
+ * Version:     0.1.2
  * Description: Move articles to the end of post titles
  * License:     GPL v2 or later
  */
